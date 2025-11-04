@@ -1,0 +1,63 @@
+# =====================
+# Node / NPM dependencies
+# =====================
+node_modules/
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =====================
+# Build / Production folders
+# =====================
+# React frontend build
+/frontend/build
+/frontend/dist
+
+# Express backend build (if transpiled, e.g., TypeScript)
+/backend/build
+/backend/dist
+
+# =====================
+# Logs
+# =====================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# =====================
+# Environment variables
+# =====================
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =====================
+# Editor / IDE files
+# =====================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =====================
+# OS generated files
+# =====================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# =====================
+# Cache
+# =====================
+.cache/
+.cache-loader/
